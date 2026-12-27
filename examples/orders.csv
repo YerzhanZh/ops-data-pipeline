@@ -1,0 +1,13 @@
+order_id,order_date,channel,country,currency,status,amount
+ORD-100,2026-12-01, web ,nl,eur,paid,59.95
+ord-101,2026-12-01,MOBILE,KZ,KZT,paid,12500
+ORD-102,2026-12-02,store,NL,EUR,refunded,9.95
+ORD-103,2026-12-02,web,GB,GBP,pending,30
+ord-100,2026-12-01,web,NL,EUR,paid,59.95
+ORD-104,2026-02-30,web,NL,EUR,paid,12.00
+ORD-105,2026-12-03,mobile,US,USD,pending,100
+ORD-105,2026-12-03,mobile,US,USD,paid,100
+ORD-106,2026-12-03,web,US,USD,paid,19.999
+ORD-107,2026-12-04,mobile,KZ,KZT,cancelled,5000
+ORD-108,2026-12-04,web,NL,EUR,paid,20.00
+ORD-109,2026-12-04,store,NL,EUR,paid,0
