@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ops-data-pipeline"
+version = "1.0.0"
+description = "Validate, reconcile and summarize operational CSV exports."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+ops-pipeline = "ops_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ops_pipeline*"]
